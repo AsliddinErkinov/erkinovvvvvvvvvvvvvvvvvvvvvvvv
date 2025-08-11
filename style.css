@@ -1,0 +1,131 @@
+.bordered {
+    border: solid 2px;
+
+}
+
+.bor-black {
+    border-color: black;
+}
+
+.bor-rad10 {
+    border-radius: 10px;
+}
+
+.bordered {
+    border: 2px solid;
+}
+
+.bor-red {
+    border-color: red;
+}
+
+.bor-rad25 {
+    border-radius: 25px;
+}
+
+.bg-deepskyblue {
+    background-color: deepskyblue;
+}
+
+.bord-left {
+    border-left: 2px;
+}
+
+.bor-green {
+    border-color: green;
+
+}
+
+.bg-azure {
+    background-color: azure;
+}
+
+.text-back-black-shad {
+
+    text-shadow: 0px 4px 3px black;
+}
+
+.text-blue-bot-left-shad {
+
+    text-shadow: -4px 4px 2px blue;
+}
+
+.text-green-top-right-shad {
+    text-shadow: 5px -5px 2px yellow;
+}
+.box-back-black-shad{
+    box-shadow: 0px 4px 3px black;
+}
+.box-green-top-left-shad{
+    box-shadow: 5px -5px 2px yellow;
+}
+.box-blue-bot-right-shad{
+    box-shadow: -4px 4px 2px blue;
+}
+
+
+.anim-move {
+
+    animation: hayda 5s;
+}
+
+@keyframes hayda {
+    0% {
+        transform: translate(1200px, 0px);
+    }
+}
+
+
+.anim-spinn {
+
+    animation: 5s yur;
+}
+
+@keyframes yur {
+    0% {
+        transform: rotate(300deg);
+    }
+}
+
+.anim-chamelion {
+    color: rgb(0, 0, 0);
+    transition: none;
+    animation: yugur 5s;
+}
+.anim-chamelion:hover{
+    color: blue;
+}
+
+
+
+.anim-all {
+    animation: aylan 5s;
+    color: rgb(0, 0, 0);
+}
+.anim-all:hover{
+    color: blue;
+}
+
+@keyframes aylan {
+    0% {
+        transform: translate( 1200px, 0px) rotate(360deg);
+        
+    }
+
+    
+    
+}
+
+.card.box-back-silver-shad {
+    width: 300px;
+    height: 300px;
+    background-color: silver;
+    box-shadow: 0px 4px 4px silver;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
